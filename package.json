@@ -1,0 +1,4 @@
+{"name":"student-analytics","private":true,"type":"module",
+"scripts":{"dev":"vite","build":"vite build","test":"node --test tests/stats.test.js","test:ui":"vitest run --environment jsdom src"},
+"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0","recharts":"^3.0.0"},
+"devDependencies":{"vite":"^6.0.0","@vitejs/plugin-react":"^4.0.0","vitest":"^3.0.0","jsdom":"^26.0.0","@testing-library/react":"^16.0.0","@testing-library/dom":"^10.0.0"}}

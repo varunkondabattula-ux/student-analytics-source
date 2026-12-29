@@ -1,0 +1,7 @@
+body{font-family:sans-serif;margin:20px;background:#f8fafc}
+label{margin-right:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+.card{background:#fff;border:1px solid #ddd;border-radius:8px;padding:8px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid #ddd;padding:5px;text-align:left}
+.msg{font-size:20px;padding:30px}
